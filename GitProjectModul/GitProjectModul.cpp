@@ -6,6 +6,8 @@
 int main()
 {
     std::cout << "Hello World!\n";
+    std::cout << "Hello\n";
+    std::cout << "H(0_0)orld!\n";
 }
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu
